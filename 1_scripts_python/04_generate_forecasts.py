@@ -112,7 +112,7 @@ if __name__ == "__main__":
     print(" Calcul des prévisions de ventes avec le modèle...")
     # Prédiction et arrondissement (car on vend des quantités entières de produits)
     predictions = model.predict(X_future)
-    predictions = [max(0, int(round(p))) for p in predictions] # Pas de ventes négatives
+    predictions = [max(0, int(round(p))) for p in predictions] # Pas de ventes négatives (a eviter)
     
    
     
